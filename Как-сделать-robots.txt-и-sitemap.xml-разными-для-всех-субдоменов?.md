@@ -2,7 +2,6 @@
 <pre>RewriteRule ^robots.txt$ robots_handler.php [L]</pre>
 2. Добавить файл robots_handler.php c содержимым:
 <pre>
-<?php
 header("Content-Type:text/plain");
 $_SERVER['HTTP_HOST'] = preg_replace('#[^a-z0-9\-.]+#si', '', $_SERVER['HTTP_HOST']);
 
@@ -57,17 +56,14 @@ else
 }    
 
 print $file;
-?>
 </pre>
 3. Обратить внимание на $part = 'Sitemap: http://'.$_SERVER['HTTP_HOST'].'/sitemap_handler.php'."\n";
 4. Через robots.txt робот будет переходить на карту сайт на sitemap_handler.php будет генерировать нужную карту согласно текущего субдомена.
 5. Добавить файл sitemap_handler.php c содержимым:
 <pre>
-<?php
 header('Content-Type: application/xml');
 $_SERVER['HTTP_HOST'] = preg_replace('#[^a-z0-9\-.]+#si', '', $_SERVER['HTTP_HOST']);
 $file = implode('', file('sitemap_000.xml'));
 $file = preg_replace('#http://(www.)?kuhni-store.com#si', 'http://' . $_SERVER['HTTP_HOST'], $file);
 print $file;
-?>
 </pre>
