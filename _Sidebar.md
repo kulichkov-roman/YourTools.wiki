@@ -1,0 +1,1 @@
+![](http://kulichkov.pro/logotype/dev_logo.png)
