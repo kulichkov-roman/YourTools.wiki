@@ -6,3 +6,14 @@
 <pre>
     http://example.com/bitrix/admin/update_system_partner.php?addmodule=itconstruct.resizer
 </pre>
+3. Паттерны для перерезатора
+<pre>
+itc\Resizer::addPreset('sliderMain', array(
+		'mode' => 'crop',
+		'width' => '1920',
+		'height' => '620',
+		'type' => 'jpg'
+	)
+);
+</pre>
+
