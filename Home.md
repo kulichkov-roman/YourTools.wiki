@@ -6,3 +6,6 @@
 
 #### Работа с изображениями, примеры и решения
 * [Установка ресайзера (перерезатора) ITC?](https://github.com/kulichkov-roman/YourTools/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%80%D0%B5%D1%81%D0%B0%D0%B9%D0%B7%D0%B5%D1%80%D0%B0-(%D0%BF%D0%B5%D1%80%D0%B5%D1%80%D0%B5%D0%B7%D0%B0%D1%82%D0%BE%D1%80%D0%B0)-ITC%3F)
+
+#### Работа с датами, примеры и решения
+* [Как вычесть из даты год, месяц, или день?](https://github.com/kulichkov-roman/YourTools/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D1%80%D0%B5%D1%81%D0%B0%D0%B9%D0%B7%D0%B5%D1%80%D0%B0-(%D0%BF%D0%B5%D1%80%D0%B5%D1%80%D0%B5%D0%B7%D0%B0%D1%82%D0%BE%D1%80%D0%B0)-ITC%3F)
