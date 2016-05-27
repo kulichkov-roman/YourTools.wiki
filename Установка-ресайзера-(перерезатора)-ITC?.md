@@ -17,3 +17,8 @@ itc\Resizer::addPreset('sliderMain', array(
 );
 </pre>
 
+4. Вызов 
+<pre>
+$arResult["DETAIL_PICTURE"]["SRC"] = itc\Resizer::get(NO_PHOTO_NEWS_ID, 'newsDetail');
+</pre>
+
