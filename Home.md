@@ -1,6 +1,9 @@
 #### YourTools (YT)
 * [Как установить YourTools (YT) к себе в проект?](https://github.com/kulichkov-roman/YourTools/wiki/%D0%9A%D0%B0%D0%BA-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%82%D1%8C-YourTools-(YT)-%D0%BA-%D1%81%D0%B5%D0%B1%D0%B5-%D0%B2-%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%3F)
 
+#### YourTools (YT) / handlers
+* [Примеры реализации handlers в YT?](https://github.com/kulichkov-roman/YourTools/wiki/YourTools-(YT)---examples)
+
 #### JS примеры и решения
 * [Как сделать самозапускаемую js функцию на jquery?](https://github.com/kulichkov-roman/prk/wiki/%D0%9A%D0%B0%D0%BA-%D1%81%D0%B4%D0%B5%D0%BB%D0%B0%D1%82%D1%8C-%D1%81%D0%B0%D0%BC%D0%BE%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D0%BA%D0%B0%D0%B5%D0%BC%D1%83%D1%8E-js-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D0%B8%D1%8E-%D0%BD%D0%B0-jquery%3F)
 
