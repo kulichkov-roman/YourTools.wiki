@@ -19,3 +19,7 @@ define("BX_UTF", true);
 
 Подробно это описано в посте Дениса Шаромова: dev.1c-bitrix.ru/community/blogs/howto/1466.php
 Оригинал статьи: http://ip-suvorov.livejournal.com/2717.html
+
+[UPD|27.12.2016] Для файлов также можно воспользоватся вариантом
+<pre>find . -type f \( -name '*.php' -or -name '*.js' -or -name '*.html' -or -name '*.css' \) -exec enca -x utf8 {} \;</pre>
+Еще полезная утилита dos2unix, конвертирует файл из Win-конца строки в Unix-формат.
