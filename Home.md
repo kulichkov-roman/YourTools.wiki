@@ -28,4 +28,4 @@
 * [Как получить субдомен из URL?](https://github.com/kulichkov-roman/YourTools/wiki/Как получить субдомен из URL?)
 
 #### Git, примеры и решения
-* [Как создать DEV-копию?](https://github.com/kulichkov-roman/YourTools/wiki/Как создать DEV-копию?)
+* [Как создать DEV-копию?](https://github.com/kulichkov-roman/YourTools/wiki/Как-создать-DEV-копию-(подключается-к-одной-БД))
