@@ -29,4 +29,4 @@
 
 #### Git, примеры и решения
 * [Как создать DEV-копию?](https://github.com/kulichkov-roman/YourTools/wiki/Как-создать-DEV-копию-(подключается-к-одной-БД))
-* [Как пушить правки на продакшин?](https://github.com/kulichkov-roman/YourTools/wiki/Как пушить правки на продакшин?))
+* [Как пушить правки на продакшин?](https://github.com/kulichkov-roman/YourTools/wiki/Как пушить правки на продакшин?)
