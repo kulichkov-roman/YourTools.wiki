@@ -3,9 +3,7 @@
 На боевом сервере:
 
 _git add ._
-
 _git commit -m "Message"_
-
 _git push_
 
 На тестовом сервере:
