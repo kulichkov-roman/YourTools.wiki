@@ -10,6 +10,7 @@ define("BX_UTF", true);
 <pre>find . -name '*.php' | while read i; do iconv -f  WINDOWS-1251 -t UTF-8 "$i" \
             >tmp; mv tmp "$i"; done</pre>
 (после этого потребуется вручную удалить кеш - /bitrix/managed_cache!)
+
 6. В файле /bitrix/php_interface/after_connect.php
 строку `$DB->Query("SET NAMES 'cp1251'");` заменить на `$DB->Query("SET NAMES 'utf8'");`
 
