@@ -12,8 +12,10 @@ define("BX_UTF", true);
 (после этого потребуется вручную удалить кеш - /bitrix/managed_cache!)
 6. В файле /bitrix/php_interface/after_connect.php
 строку `$DB->Query("SET NAMES 'cp1251'");` заменить на `$DB->Query("SET NAMES 'utf8'");`
+
 7. В файле /bitrix/php_interface/after_connect_d7.php
 строку `$connection->queryExecute("SET NAMES 'cp1251'");` заменить на `$connection->queryExecute("SET NAMES 'utf8'");`
+
 8. Зайти в административный раздел сайта в "Настройки"-"Настройки продукта"-"Языки интерфейса"-"Russian" (www.example.com/bitrix/admin/lang_edit.php?lang=ru&LID=ru) и изменить кодировку с windows-1251 на utf8
 изменить кодировку сайта с Windows-1251 на UTF-8 в "Настройки"-"Настройки продукта"-"Сайты"-"Список сайтов"-(идентификатор сайта).
 
