@@ -15,6 +15,8 @@ git commit -m "initial commit"
 [путь заменить на нужный]git remote add origin https://github.com/kulichkov-roman/ropt.git
 git push -u origin master
 ````````
+Либо можно настроить через ssh-ключи http://stackoverflow.com/questions/2643502/git-permission-denied-publickey
+
 + На dev-сервере в пустой папке проекта 
     git clone https://github.com/kulichkov-roman/ropt.git .
 
