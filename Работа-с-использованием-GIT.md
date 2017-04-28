@@ -47,8 +47,9 @@
 
 На тестовом сервере:
 
-````git push````
+````$ git config --global core.autocrlf true````
 
+````git push````
 
 Далее вытягиваем изменения на боевом сервере.
 
